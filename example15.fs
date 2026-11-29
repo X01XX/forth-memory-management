@@ -93,26 +93,6 @@ cs
     true
 ;
 
-\ If both args are lists, recursively call to struct-lists-eq-any-order?
-: struct-lists-eq-any-order2? ( lst1 lst0 -- bool )
-    \ Check args.
-    dup is-list?
-    ifnot
-        2drop
-        false
-        exit
-    then
-
-    over is-list?
-    ifnot
-        2drop
-        false
-        exit
-    then
-
-    struct-lists-eq-any-order?-xt execute
-;
-
 \ Return true if an item is a member of a list.
 \ This is meant to handle mixed type lists, and lists containing lists.
 : struct-list-member? ( item list -- flag )
@@ -140,7 +120,7 @@ cs
                     \ They are the same struct types.
                     dup is-list?                    \ item link item link-data bool
                     if
-                        struct-lists-eq-any-order2?     \ item link bool
+                        struct-lists-eq-any-order?-xt execute
                         if
                             2drop
                             true
@@ -295,7 +275,7 @@ list-new to structinfo-list-store
 
     structinfo-list-store structinfo-list-project-deallocated
 
-    cr ." test 2 ok, list- are not equal, order matters."
+    cr ." test 2 ok, lists are not equal, order matters."
 
     \ Test 3, lists s/b equal, although not address identical.
     s" ( r1111 ( r0101 5 abc) (cde r0101))" list-from-string \ lst1  t | f
