@@ -93,7 +93,8 @@ The examples can be run with the commands:
   gforth example13.fs \ Shows detection of double deallocation.
 
   gforth example14.fs \ Shows detection of use after deallocation, using an argument check at the beginning of a function.
-  
+
+  gforth example15.fs \ Testing equality of mixed item lists.
 </pre>
 
 Memory use before, and after, deallocating is shown.  The Min Free column shows the lowest level of struct instances available during the program run,
