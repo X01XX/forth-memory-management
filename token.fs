@@ -86,6 +86,18 @@ token-header-disp cell+ constant token-string-disp
 ;
 
 \ Return true if two tokens are equal.
+: tokens-eq? ( tkn1 tkn0 -- flag )
+    \ Check args.
+    assert( tos is-token? )
+    assert( nos is-token? )
+
+    token-get-string        \ tkn1 c-addr0 u0
+    rot                     \ c-addr0 u0 tkn1
+    token-get-string        \ c-addr0 u0 c-addr1 u1
+    str=                    \ result
+;
+
+\ Return true if two tokens are equal.
 : token-eq ( tkn1 tkn2 -- flag )
     \ Check args.
     assert( tos is-token? )

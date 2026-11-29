@@ -278,6 +278,34 @@ region-state-0-disp cell+   constant region-state-1-disp
     then
 ;
 
+\ Return true if two regions are equal.
+: regions-eq? ( reg1 reg0 -- flag )
+    \ Check args.
+    assert( tos is-region? )
+    assert( nos is-region? )
+
+    \ Check address.
+    2dup =                  \ reg1 reg0 bool
+    if
+        2drop
+        true
+        exit
+    then
+
+    over region-high-state  \ reg1 reg0 reg1-h'
+    over region-high-state  \ reg1 reg0 reg1-h' reg0-h'
+    =                       \ reg1 reg0 bool
+    ifnot
+        2drop
+        false
+        exit
+    then
+
+    region-low-state        \ reg1 reg0-low'
+    swap region-low-state   \ reg0-low' reg1-low'
+    =                       \ bool
+;
+
 \ Return the union of two regions.
 : region-union ( reg1 reg0 -- reg3 )
     \ Check args.

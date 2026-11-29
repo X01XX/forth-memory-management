@@ -19,3 +19,10 @@
 
 ' xtabort value structinfo-list-deallocate-struct-list-xt
 
+' xtabort value struct-lists-eq-any-order?-xt
+
+' xtabort value is-struct?-xt
+
+
+
+

@@ -1,0 +1,27 @@
+
+debug on
+Initializing Link store.
+Initializing List store.
+Initializing StructInfo store.
+Initializing Token store.
+Initializing Region store.
+
+lst1: (r1111 (r0101 5 "abc") ("cde" r0101))
+lst2: (r1111 (r0101 5 "abc") ("cde" r0101))
+No memory leaks.
+test 1 ok, non-identical lists are equal, order matters.
+
+lst1: (r1111 (r0101 5 "abc") ("cde" r0101))
+lst2: (r1111 (r0101 5 "abc") ("cde" r0111))
+No memory leaks.
+test 2 ok, list- are not equal, order matters.
+
+lst1: (r1111 (r0101 5 "abc") ("cde" r0101))
+lst2: (r1111 ("abc" r0101 5 ) (r0101 "cde"))
+No memory leaks.
+test 3 ok, lists are equal, order does not matter.
+
+lst1: (r1111 (r0101 5 "abc") ("cde" r0101))
+lst2: (r1111 ("abc" r0101 5 ) (r0001 "cde"))
+No memory leaks.
+test 4 ok, lists are not equal, order does not matter.

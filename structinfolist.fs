@@ -62,9 +62,6 @@
     \ Check arg.
     assert( tos is-structinfo-list? )
 
-    \ Check args.
-    assert( tos is-structinfo-list? )
-
     [ ' structinfo-inst-id-eq ] literal -rot list-find
 ;
 
@@ -428,7 +425,7 @@
     assert( nos is-structinfo? )
 
     \ Check for duplicate struct id.
-    [ ' structinfo-id-eq ] literal      \ snf1 snf-lst0 xt
+    [ ' structinfo-ids-eq? ] literal    \ snf1 snf-lst0 xt
     #2 pick #2 pick                     \ snf1 snf-lst0 xt snf1 snf-lst1
     list-member?                        \ snf1 snf-lst0 bool
     abort" structinfo-list-push-end: Duplicat struct id?"
@@ -443,7 +440,7 @@
     assert( nos is-structinfo? )
 
     \ Check for duplicate struct id.
-    [ ' structinfo-id-eq ] literal      \ snf1 snf-lst0 xt
+    [ ' structinfo-ids-eq? ] literal    \ snf1 snf-lst0 xt
     #2 pick #2 pick                     \ snf1 snf-lst0 xt snf1 snf-lst1
     list-member?                        \ snf1 snf-lst0 bool
     abort" structinfo-list-push: Duplicate struct id?"
@@ -468,6 +465,8 @@
     then
 ;
 
+' is-struct? to is-struct?-xt
+
 \ Return a structinfo instance for an address, if its a struct instance.
 : get-structinfo ( addr -- snf t | f )
     get-first-word              \ w t | f
@@ -491,23 +490,29 @@
         ?dup
     while
         dup link-get-data               \ lst-link data
-
-        dup get-structinfo              \ lst-link data, snf t | f
-        if                              \ lst-link data snf
-            \ Print a struct instance.
-            structinfo-get-print-xt     \ lst-link data xt
-            execute                     \ lst-link
+        dup is-list?
+        if
+            recurse
 
             link-get-next
             dup 0<> if space then
-        else                            \ lst-link data
-            \ Print a number.
-            .
+        else
+            dup get-structinfo              \ lst-link data, snf t | f
+            if                              \ lst-link data snf
+                \ Print a struct instance.
+                structinfo-get-print-xt     \ lst-link data xt
+                execute                     \ lst-link
 
-            link-get-next
+                link-get-next
+                dup 0<> if space then
+            else                            \ lst-link data
+                \ Print a number.
+                .
+                link-get-next
+            then
         then
     repeat
-    ." )"                               \
+    ." )"
 ;
 
 ' structinfo-list-print-struct-list to structinfo-list-print-struct-list-xt
@@ -584,3 +589,72 @@
     2drop
     false
 ;
+
+\ Return true if two items are equal.
+: structinfo-list-items-eq? ( itm1 itm0 -- bool )
+    \ Handle the possibility of integers instead of structs.
+
+    \ Check numeric equality, works for integers and struct addresses.
+    2dup =
+    if
+        2drop true
+        \ cr ." exit 1"
+        exit
+    then
+
+    \ Get first word of itm1.
+    over get-first-word         \ itm1 itm0, id1 t | f ( could be an integer )
+    ifnot
+        \ If its an integer, it already failed the numeric test, else I don't know what it is.
+        2drop false
+        \ cr ." exit 2"
+        exit
+    then
+
+    \ Get first word of itm0.
+    over get-first-word         \ itm1 itm0 id1, id0 t | f ( could be an integer )
+    ifnot
+        \ If its an integer, it already failed the numeric test, else I don't know what it is.
+        2drop false
+        \ cr ." exit 3"
+        exit
+    then
+
+    \ We should be dealing with structs at this point.
+
+    \ Check kind of structs.    \ itm1 itm0 id1 id0
+    over =                      \ itm1 itm0 bool
+    ifnot
+        2drop false
+        \ cr ." exit 4"
+        exit
+    then
+
+    \ Check <struct>s-eq?
+    structinfo-list-store       \ itm1 itm0 id1 snf-lst
+    structinfo-list-find        \ itm1 itm0, snfx t | f
+    ifnot
+        \ Can't find info on an id.
+        2drop false
+        \ cr ." exit 5"
+        exit
+    then
+
+    \ Get <struct>s-eq? xt.
+    structinfo-get-eq-xt        \ itm1 itm0 eq-xt
+
+    \ Check for noop xt.
+    dup [ ' noop ] literal =    \ itm1 itm0 eq-xt bool
+    if
+        drop 2drop false
+        \ cr ." exit 6"
+        exit
+    then
+
+    \ Test the two structs.
+    execute                     \ bool
+    \ cr ." structinfo-list-items-eq?: end " .s
+;
+
+
+

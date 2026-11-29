@@ -1,0 +1,421 @@
+< previous, > current
+/home/earl/gforth-mma2/example10.fs
+34,36c34,36
+< ' from-string-false ' link-deallocate ' .link s" Link" link-mma link-struct-id structinfo-new structinfo-list-store structinfo-list-push
+< ' from-string-false ' structinfo-list-deallocate-struct-list ' structinfo-list-print-struct-list s" List" list-mma list-struct-id structinfo-new structinfo-list-store structinfo-list-push-end
+< ' from-string-false ' structinfo-deallocate ' .structinfo s" StructInfo" structinfo-mma structinfo-struct-id structinfo-new structinfo-list-store structinfo-list-push-end
+---
+> ' noop ' noop ' noop ' from-string-false ' link-deallocate ' .link s" Link" link-mma link-struct-id structinfo-new structinfo-list-store structinfo-list-push
+> ' noop ' noop ' noop ' from-string-false ' structinfo-list-deallocate-struct-list ' structinfo-list-print-struct-list s" List" list-mma list-struct-id structinfo-new structinfo-list-store structinfo-list-push-end
+> ' noop ' noop ' noop ' from-string-false ' structinfo-deallocate ' .structinfo s" StructInfo" structinfo-mma structinfo-struct-id structinfo-new structinfo-list-store structinfo-list-push-end
+40,41c40,41
+< ' from-string-false ' floatnum-deallocate ' .floatnum s" FloatNum" floatnum-mma floatnum-struct-id structinfo-new structinfo-list-store structinfo-list-push-end
+< ' from-string-false ' token-deallocate ' .token s" Token" token-mma token-struct-id structinfo-new structinfo-list-store structinfo-list-push-end
+---
+> ' noop ' noop ' noop ' from-string-false ' floatnum-deallocate ' .floatnum s" FloatNum" floatnum-mma floatnum-struct-id structinfo-new structinfo-list-store structinfo-list-push-end
+> ' noop ' noop ' noop ' from-string-false ' token-deallocate ' .token s" Token" token-mma token-struct-id structinfo-new structinfo-list-store structinfo-list-push-end
+/home/earl/gforth-mma2/example11.fs
+52,54c52,54
+< ' from-string-false ' link-deallocate ' .link s" Link" link-mma link-struct-id structinfo-new structinfo-list-store structinfo-list-push
+< ' from-string-false ' structinfo-list-deallocate-struct-list ' structinfo-list-print-struct-list s" List" list-mma list-struct-id structinfo-new structinfo-list-store structinfo-list-push-end
+< ' from-string-false ' structinfo-deallocate ' .structinfo s" StructInfo" structinfo-mma structinfo-struct-id structinfo-new structinfo-list-store structinfo-list-push-end
+---
+> ' noop ' noop ' noop ' from-string-false ' link-deallocate ' .link s" Link" link-mma link-struct-id structinfo-new structinfo-list-store structinfo-list-push
+> ' noop ' noop ' noop ' from-string-false ' structinfo-list-deallocate-struct-list ' structinfo-list-print-struct-list s" List" list-mma list-struct-id structinfo-new structinfo-list-store structinfo-list-push-end
+> ' noop ' noop ' noop ' from-string-false ' structinfo-deallocate ' .structinfo s" StructInfo" structinfo-mma structinfo-struct-id structinfo-new structinfo-list-store structinfo-list-push-end
+58,60c58,60
+< ' from-string-false ' token-deallocate ' .token s" Token" token-mma token-struct-id structinfo-new structinfo-list-store structinfo-list-push-end
+< ' region-from-string ' region-deallocate ' .region s" Region" region-mma region-struct-id structinfo-new structinfo-list-store structinfo-list-push-end
+< ' floatnum-from-string ' floatnum-deallocate ' .floatnum s" FloatNum" floatnum-mma floatnum-struct-id structinfo-new structinfo-list-store structinfo-list-push-end
+---
+> ' noop ' noop ' noop ' from-string-false ' token-deallocate ' .token s" Token" token-mma token-struct-id structinfo-new structinfo-list-store structinfo-list-push-end
+> ' noop ' noop ' noop ' region-from-string ' region-deallocate ' .region s" Region" region-mma region-struct-id structinfo-new structinfo-list-store structinfo-list-push-end
+> ' noop ' noop ' noop ' floatnum-from-string ' floatnum-deallocate ' .floatnum s" FloatNum" floatnum-mma floatnum-struct-id structinfo-new structinfo-list-store structinfo-list-push-end
+/home/earl/gforth-mma2/example12.fs
+/home/earl/gforth-mma2/example13.fs
+/home/earl/gforth-mma2/example14.fs
+/home/earl/gforth-mma2/example15.fs
+/home/earl/gforth-mma2/example2.fs
+/home/earl/gforth-mma2/example3.fs
+/home/earl/gforth-mma2/example4.fs
+/home/earl/gforth-mma2/example5.fs
+32,34c32,34
+< ' from-string-false ' link-deallocate ' .link s" Link" link-mma link-struct-id structinfo-new structinfo-list-store structinfo-list-push
+< ' from-string-false ' structinfo-list-deallocate-struct-list ' structinfo-list-print-struct-list s" List" list-mma list-struct-id structinfo-new structinfo-list-store structinfo-list-push-end
+< ' from-string-false ' structinfo-deallocate ' .structinfo s" StructInfo" structinfo-mma structinfo-struct-id structinfo-new structinfo-list-store structinfo-list-push-end
+---
+> ' noop ' noop ' noop ' from-string-false ' link-deallocate ' .link s" Link" link-mma link-struct-id structinfo-new structinfo-list-store structinfo-list-push
+> ' noop ' noop ' noop ' from-string-false ' structinfo-list-deallocate-struct-list ' structinfo-list-print-struct-list s" List" list-mma list-struct-id structinfo-new structinfo-list-store structinfo-list-push-end
+> ' noop ' noop ' noop ' from-string-false ' structinfo-deallocate ' .structinfo s" StructInfo" structinfo-mma structinfo-struct-id structinfo-new structinfo-list-store structinfo-list-push-end
+39c39
+< ' region-from-string ' region-deallocate ' .region s" Region" region-mma region-struct-id structinfo-new structinfo-list-store structinfo-list-push-end
+---
+> ' noop ' noop ' noop ' region-from-string ' region-deallocate ' .region s" Region" region-mma region-struct-id structinfo-new structinfo-list-store structinfo-list-push-end
+42c42
+< ' name-new ' name-deallocate ' .name s" Name" name-mma name-struct-id structinfo-new structinfo-list-store structinfo-list-push-end
+---
+> ' noop ' noop ' noop ' name-new ' name-deallocate ' .name s" Name" name-mma name-struct-id structinfo-new structinfo-list-store structinfo-list-push-end
+/home/earl/gforth-mma2/example6.fs
+/home/earl/gforth-mma2/example7.fs
+30,33c30,33
+< ' from-string-false ' link-deallocate ' .link s" Link" link-mma link-struct-id structinfo-new structinfo-list-store structinfo-list-push
+< ' from-string-false ' structinfo-list-deallocate-struct-list ' structinfo-list-print-struct-list s" List" list-mma list-struct-id structinfo-new structinfo-list-store structinfo-list-push-end
+< ' from-string-false ' structinfo-deallocate ' .structinfo s" StructInfo" structinfo-mma structinfo-struct-id structinfo-new structinfo-list-store structinfo-list-push-end
+< ' region-from-string ' region-deallocate ' .region s" Region" region-mma region-struct-id structinfo-new structinfo-list-store structinfo-list-push
+---
+> ' noop ' noop ' noop ' from-string-false ' link-deallocate ' .link s" Link" link-mma link-struct-id structinfo-new structinfo-list-store structinfo-list-push
+> ' noop ' noop ' noop ' from-string-false ' structinfo-list-deallocate-struct-list ' structinfo-list-print-struct-list s" List" list-mma list-struct-id structinfo-new structinfo-list-store structinfo-list-push-end
+> ' noop ' noop ' noop ' from-string-false ' structinfo-deallocate ' .structinfo s" StructInfo" structinfo-mma structinfo-struct-id structinfo-new structinfo-list-store structinfo-list-push-end
+> ' noop ' noop ' noop ' region-from-string ' region-deallocate ' .region s" Region" region-mma region-struct-id structinfo-new structinfo-list-store structinfo-list-push
+/home/earl/gforth-mma2/example8.fs
+30,33c30,33
+< ' from-string-false ' link-deallocate ' .link s" Link" link-mma link-struct-id structinfo-new structinfo-list-store structinfo-list-push
+< ' from-string-false ' structinfo-list-deallocate-struct-list ' structinfo-list-print-struct-list s" List" list-mma list-struct-id structinfo-new structinfo-list-store structinfo-list-push-end
+< ' from-string-false ' structinfo-deallocate ' .structinfo s" StructInfo" structinfo-mma structinfo-struct-id structinfo-new structinfo-list-store structinfo-list-push-end
+< ' region-from-string ' region-deallocate ' .region s" Region" region-mma region-struct-id structinfo-new structinfo-list-store structinfo-list-push
+---
+> ' noop ' noop ' noop ' from-string-false ' link-deallocate ' .link s" Link" link-mma link-struct-id structinfo-new structinfo-list-store structinfo-list-push
+> ' noop ' noop ' noop ' from-string-false ' structinfo-list-deallocate-struct-list ' structinfo-list-print-struct-list s" List" list-mma list-struct-id structinfo-new structinfo-list-store structinfo-list-push-end
+> ' noop ' noop ' noop ' from-string-false ' structinfo-deallocate ' .structinfo s" StructInfo" structinfo-mma structinfo-struct-id structinfo-new structinfo-list-store structinfo-list-push-end
+> ' noop ' noop ' noop ' region-from-string ' region-deallocate ' .region s" Region" region-mma region-struct-id structinfo-new structinfo-list-store structinfo-list-push
+/home/earl/gforth-mma2/example.fs
+/home/earl/gforth-mma2/floatnum.fs
+/home/earl/gforth-mma2/floatnumlist.fs
+/home/earl/gforth-mma2/globals.fs
+/home/earl/gforth-mma2/link.fs
+/home/earl/gforth-mma2/list2.fs
+/home/earl/gforth-mma2/list.fs
+275c275
+<     \ Check arg.
+---
+>    \ Check arg.
+280c280
+<         ?dup
+---
+>         ?dup 
+287c287
+<         if
+---
+>         if   
+289,292c289,292
+<             2drop drop
+<             true
+<             exit
+<         then
+---
+>             2drop drop 
+>             true 
+>             exit 
+>         then 
+/home/earl/gforth-mma2/mm_array.fs
+/home/earl/gforth-mma2/name.fs
+/home/earl/gforth-mma2/namelist.fs
+/home/earl/gforth-mma2/numlist.fs
+/home/earl/gforth-mma2/region.fs
+280a281,308
+> \ Return true if two regions are equal.
+> : regions-eq? ( reg1 reg0 -- flag )
+>     \ Check args.
+>     assert( tos is-region? )
+>     assert( nos is-region? )
+> 
+>     \ Check address.
+>     2dup =                  \ reg1 reg0 bool
+>     if
+>         2drop
+>         true
+>         exit
+>     then
+> 
+>     over region-high-state  \ reg1 reg0 reg1-h'
+>     over region-high-state  \ reg1 reg0 reg1-h' reg0-h'
+>     =                       \ reg1 reg0 bool
+>     ifnot
+>         2drop
+>         false
+>         exit
+>     then
+> 
+>     region-low-state        \ reg1 reg0-low'
+>     swap region-low-state   \ reg0-low' reg1-low'
+>     =                       \ bool
+> ;
+> 
+/home/earl/gforth-mma2/regionlist.fs
+/home/earl/gforth-mma2/stack.fs
+/home/earl/gforth-mma2/stackprint2.fs
+/home/earl/gforth-mma2/stackprint.fs
+/home/earl/gforth-mma2/state.fs
+/home/earl/gforth-mma2/struct.fs
+/home/earl/gforth-mma2/structinfo.fs
+5c5
+<    #10 constant structinfo-struct-number-cells
+---
+>    #13 constant structinfo-struct-number-cells
+13,14c13,19
+< structinfo-deallocate-xt-disp   cell+   constant structinfo-from-string-xt-disp \ ' noop, or an xt to return a struct. ( c-addr u -- instance t | f )
+< structinfo-from-string-xt-disp  cell+   constant structinfo-name-disp           \ Up to 4 cells for name string.
+---
+> structinfo-deallocate-xt-disp   cell+   constant structinfo-from-string-xt-disp \ ' noop, or an xt to return struct from string. ( c-addr u -- instance t | f )
+> structinfo-from-string-xt-disp  cell+   constant structinfo-eq-xt-disp          \ ' noop, or an xt to return <struct>s-eq?
+> structinfo-eq-xt-disp           cell+   constant structinfo-valid-list?-xt-disp \ ' noop, or an xt to validate a list defining a struct.
+> structinfo-valid-list?-xt-disp  cell+   constant structinfo-from-list-xt-disp   \ ' noop, or an xt to return a struct from a validated list.
+>                                                                                 \ Should be both noop xt, or both non-noop xt.
+> structinfo-from-list-xt-disp    cell+   constant structinfo-name-disp           \ Up to 4 cells for name string.
+> 
+31,32c36,37
+< : is-structinfo? ( tos -- bool )
+<     dup structinfo-mma mma-is-item? \ tos bool
+---
+> : is-structinfo? ( tos -- flag )
+>     dup structinfo-mma mma-is-item? \ addr bool
+35c40
+<         structinfo-struct-id =      \ bool
+---
+>         structinfo-struct-id =             \ bool
+135a141,179
+> \ Set structinfo eq-xt cell, can be ' noop.
+> : _structinfo-set-eq-xt ( xt1 snf0 -- )
+>     structinfo-eq-xt-disp + !
+> ;
+> 
+> \ Get structinfo eq-xt cell, may be ' noop.
+> : structinfo-get-eq-xt ( snf0 -- xt )
+>     \ Check arg.
+>     assert( tos is-structinfo? )
+> 
+>     structinfo-eq-xt-disp + @
+> ;
+> 
+> \ Set structinfo valid-list?-xt cell, can be ' noop.
+> : _structinfo-set-valid-list?-xt ( xt1 snf0 -- )
+>     structinfo-valid-list?-xt-disp + !
+> ;
+> 
+> \ Get structinfo valid-list?-xt cell, may be ' noop.
+> : structinfo-get-valid-list?-xt ( snf0 -- xt )
+>     \ Check arg.
+>     assert( tos is-structinfo? )
+> 
+>     structinfo-valid-list?-xt-disp + @
+> ;
+> 
+> \ Set structinfo from-list-xt cell, can be ' noop.
+> : _structinfo-set-from-list-xt ( xt1 snf0 -- )
+>     structinfo-from-list-xt-disp + !
+> ;
+> 
+> \ Get structinfo from-list-xt cell, may be ' noop.
+> : structinfo-get-from-list-xt ( snf0 -- xt )
+>     \ Check arg.
+>     assert( tos is-structinfo? )
+> 
+>     structinfo-from-list-xt-disp + @
+> ;
+> 
+139c183
+< : structinfo-new ( from-string-xt deallocate-xt print-xt c-addr u mma1 id0 -- snf )
+---
+> : structinfo-new ( from-list-xt valid-list?-xt eq-xt from-string-xt deallocate-xt print-xt c-addr u mma1 id0 -- snf )
+145c189
+<     dup 1 < abort" Invalid struct id."
+---
+>     dup 1 < abort" Invalid structinfo struct id."
+148c192
+<     struct-allocate                     \ fs-xt d-xt p-xt c-addr u mma1 id0 snf
+---
+>     struct-allocate                     \ fl-xt vl-xt eq-xt fs-xt d-xt p-xt c-addr u mma1 id0 snf
+151c195,196
+<     tuck _structinfo-set-inst-id        \ fs-xt d-xt p-xt c-addr u mma1 snf
+---
+>     over 1 < abort" Invalid target struct id"
+>     tuck _structinfo-set-inst-id        \ fl-xt vl-xt eq-xt fs-xt d-xt p-xt c-addr u mma1 snf
+154c199
+<     tuck _structinfo-set-mma            \ fs-xt d-xt p-xt c-addr u snf
+---
+>     tuck _structinfo-set-mma            \ fl-xt vl-xt eq-xt fs-xt d-xt p-xt c-addr u snf
+157,159c202,204
+<     -rot                                \ fs-xt d-xt p-xt snf c-addr u
+<     #2 pick                             \ fs-xt d-xt p-xt snf c-addr u snf
+<     _structinfo-set-name                \ fs-xt d-xt p-xt snf
+---
+>     -rot                                \ fl-xt vl-xt eq-xt fs-xt d-xt p-xt snf c-addr u
+>     #2 pick                             \ fl-xt vl-xt eq-xt fs-xt d-xt p-xt snf c-addr u snf
+>     _structinfo-set-name                \ fl-xt vl-xt eq-xt fs-xt d-xt p-xt snf
+162c207
+<     tuck _structinfo-set-print-xt       \ fs-xt d-xt snf
+---
+>     tuck _structinfo-set-print-xt       \ fl-xt vl-xt eq-xt fs-xt d-xt snf
+165c210
+<     tuck _structinfo-set-deallocate-xt  \ fs-xt snf
+---
+>     tuck _structinfo-set-deallocate-xt  \ fl-xt vl-xt eq-xt fs-xt snf
+168c213,222
+<     tuck _structinfo-set-from-string-xt \ snf
+---
+>     tuck _structinfo-set-from-string-xt \ fl-xt vl-xt eq-xt snf
+> 
+>     \ Set eq-xt.
+>     tuck _structinfo-set-eq-xt          \ fl-xt vl-xt snf
+> 
+>     \ Set valid-list?-xt.
+>     tuck _structinfo-set-valid-list?-xt \ fl-xt snf
+> 
+>     \ Set from-lst xt.
+>     tuck _structinfo-set-from-list-xt   \ snf
+179c233
+< : structinfo-id-eq ( snf1 snf0 -- flag )
+---
+> : structinfo-ids-eq? ( snf1 snf0 -- flag )
+210d263
+< 
+/home/earl/gforth-mma2/structinfolist.fs
+65,67d64
+<     \ Check args.
+<     assert( tos is-structinfo-list? )
+< 
+431c428
+<     [ ' structinfo-id-eq ] literal      \ snf1 snf-lst0 xt
+---
+>     [ ' structinfo-ids-eq? ] literal    \ snf1 snf-lst0 xt
+446c443
+<     [ ' structinfo-id-eq ] literal      \ snf1 snf-lst0 xt
+---
+>     [ ' structinfo-ids-eq? ] literal    \ snf1 snf-lst0 xt
+470a468,469
+> ' is-struct? to is-struct?-xt
+> 
+494,499c493,495
+< 
+<         dup get-structinfo              \ lst-link data, snf t | f
+<         if                              \ lst-link data snf
+<             \ Print a struct instance.
+<             structinfo-get-print-xt     \ lst-link data xt
+<             execute                     \ lst-link
+---
+>         dup is-list?
+>         if  
+>             recurse
+503,507c499,512
+<         else                            \ lst-link data
+<             \ Print a number.
+<             .
+< 
+<             link-get-next
+---
+>         else
+>             dup get-structinfo              \ lst-link data, snf t | f
+>             if                              \ lst-link data snf
+>                 \ Print a struct instance.                                                                                                                                                                    
+>                 structinfo-get-print-xt     \ lst-link data xt
+>                 execute                     \ lst-link
+> 
+>                 link-get-next
+>                 dup 0<> if space then
+>             else                            \ lst-link data
+>                 \ Print a number.
+>                 .   
+>                 link-get-next
+>             then
+510c515
+<     ." )"                               \
+---
+>     ." )"
+586a592,660
+> 
+> \ Return true if two items are equal.
+> : structinfo-list-items-eq? ( itm1 itm0 -- bool )
+>     \ Handle the possibility of integers instead of structs.
+> 
+>     \ Check numeric equality, works for integers and struct addresses.
+>     2dup =
+>     if
+>         2drop true
+>         \ cr ." exit 1"
+>         exit
+>     then
+> 
+>     \ Get first word of itm1.
+>     over get-first-word         \ itm1 itm0, id1 t | f ( could be an integer )
+>     ifnot
+>         \ If its an integer, it already failed the numeric test, else I don't know what it is.
+>         2drop false
+>         \ cr ." exit 2"
+>         exit
+>     then
+> 
+>     \ Get first word of itm0.
+>     over get-first-word         \ itm1 itm0 id1, id0 t | f ( could be an integer )
+>     ifnot
+>         \ If its an integer, it already failed the numeric test, else I don't know what it is.
+>         2drop false
+>         \ cr ." exit 3"
+>         exit
+>     then
+> 
+>     \ We should be dealing with structs at this point.
+> 
+>     \ Check kind of structs.    \ itm1 itm0 id1 id0
+>     over =                      \ itm1 itm0 bool
+>     ifnot
+>         2drop false
+>         \ cr ." exit 4"
+>         exit
+>     then
+> 
+>     \ Check <struct>s-eq?
+>     structinfo-list-store       \ itm1 itm0 id1 snf-lst
+>     structinfo-list-find        \ itm1 itm0, snfx t | f
+>     ifnot
+>         \ Can't find info on an id.
+>         2drop false
+>         \ cr ." exit 5"
+>         exit
+>     then
+> 
+>     \ Get <struct>s-eq? xt.
+>     structinfo-get-eq-xt        \ itm1 itm0 eq-xt
+> 
+>     \ Check for noop xt.
+>     dup [ ' noop ] literal =    \ itm1 itm0 eq-xt bool
+>     if
+>         drop 2drop false
+>         \ cr ." exit 6"
+>         exit
+>     then
+> 
+>     \ Test the two structs.
+>     execute                     \ bool
+>     \ cr ." structinfo-list-items-eq?: end " .s
+> ;
+> 
+> 
+> 
+/home/earl/gforth-mma2/structlist.fs
+/home/earl/gforth-mma2/test.fs
+/home/earl/gforth-mma2/token.fs
+88a89,100
+> : tokens-eq? ( tkn1 tkn0 -- flag )
+>     \ Check args.
+>     assert( tos is-token? )
+>     assert( nos is-token? )
+> 
+>     token-get-string        \ tkn1 c-addr0 u0
+>     rot                     \ c-addr0 u0 tkn1
+>     token-get-string        \ c-addr0 u0 c-addr1 u1
+>     str=                    \ result
+> ;
+> 
+> \ Return true if two tokens are equal.
+/home/earl/gforth-mma2/tokenlist.fs
+/home/earl/gforth-mma2/tools2.fs
+/home/earl/gforth-mma2/tools.fs
+/home/earl/gforth-mma2/xtindirect.fs
+21a22,28
+> ' xtabort value struct-lists-eq-any-order?-xt
+> 
+> ' xtabort value is-struct?-xt
+> 
+> 
+> 
+> 

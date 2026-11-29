@@ -272,7 +272,7 @@ list-header-disp    cell+   constant list-links-disp
 \ e.g. TOS is a list of numbers.
 \ [ ' = ] literal over #5 swap list-member?
 : list-member? ( xt item list -- flag )
-    \ Check arg.
+   \ Check arg.
     assert( tos is-list? )
 
     list-get-links              \ xt item link
