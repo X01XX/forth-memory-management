@@ -1,5 +1,5 @@
 # forth-memory-management
-These ideas should work in Assembler Language (see the risc-v-memory-management-vf2 project) and C.
+These ideas should work in C and Assembler Language (see the risc-v-memory-management-vf2 project).
 
 Pair an array of potential struct instances, with a special-purpose stack, giving an array-stack.
 
@@ -11,7 +11,7 @@ My first structs implemented lists.  With lists of struct instances, you can do 
 The special-purpose stack does not use a dedicated register, it stores position information in the stack struct header.
 This requires additional cycles for a load and a store, but allows any number of stacks.
 
-The stack of an array-stack is initialized with the address of each array instance.  The maximum required size of the stack is known.
+The stack of an array-stack is initialized with the address of each array instance. The maximum required size of the stack is known.
 
 Allocation and deallocation is fairly fast because it involves simply popping, or pushing, the stack.
 
@@ -21,7 +21,7 @@ an infinite number of allocations, and deallocations, are possible.
 Allocations, and deallocations, cause increasing disorder of the addresses on the stack,
 which has no effect on the utility, or speed, of the array-stack.
 
-From low to high memory usage, there is no effect on performance, no memory fragmentation. Possibly a plus for RTC programming.
+From low to high memory usage, there is no effect on performance, no memory fragmentation. A plus for RTC programming.
 
 That a stack is used to provide memory management to a stack-based language is sublime.
 Forth runs on an OS that uses stacks. Its stacks, all the way down.
@@ -94,13 +94,13 @@ The examples can be run with the commands:
 
   gforth example14.fs \ Shows detection of use after deallocation, using an argument check at the beginning of a function.
 
-  gforth example15.fs \ Testing equality of mixed item lists.
+  gforth example15.fs \ Testing equality of complex lists.
 </pre>
 
 Memory use before, and after, deallocating is shown.  The Min Free column shows the lowest level of struct instances available during the program run,
 for tuning purposes.
 
-Huge varying demand for particular types of structs, from run to run, can be a problem.  This can be ameliorated by allocating a larger amount of memory to the struct arrays.  Having one such struct is no problem compared to a more dynamic method, but having multiple such structs could pressure the available memory.
+Huge varying demand for particular types of structs, from run to run, can be a problem. Allocating extra memory for many structs can put pressure on the available memory.
 
 Total number of allocations, per struct kind, are shown in the memory print.  At end, the deallocations equal the allocations.
 
