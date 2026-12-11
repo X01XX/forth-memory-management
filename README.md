@@ -11,7 +11,7 @@ My first structs implemented lists.  With lists of struct instances, you can do 
 The special-purpose stack does not use a dedicated register, it stores position information in the stack struct header.
 This requires additional cycles for a load and a store, but allows any number of stacks.
 
-The stack of an array-stack is initialized with the address of each array instance. The maximum required size of the stack is known.
+The stack of a array-stack is initialized with the address of each array instance. The maximum required size of the stack is known.
 
 Allocation and deallocation is fairly fast because it involves simply popping, or pushing, the stack.
 
